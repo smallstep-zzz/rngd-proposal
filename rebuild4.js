@@ -82,7 +82,7 @@ function screen(p){var m=cam.vp,w=m[3]*p[0]+m[7]*p[1]+m[11]*p[2]+m[15];return[((
 
 var mx=0,my=0,sx=0,sy=0,since=[0,null,null,null,null,null,null],pins=[].slice.call(document.querySelectorAll('.pin')),chips=[].slice.call(document.querySelectorAll('.chip'));
 var spin=[0,0,0,0,0,0,0],drag=null,now_=0,open_=true,out=[],ripple={x:0,z:0,t:-9},pulse=-9,burst=-9,burstAt=0,cur=0;
-var HINT=['눌러서 물결 · 끌면 돌아갑니다','플러그를 눌러 보세요','눌러서 덮개 여닫기','카드를 눌러 빼고 꽂기','서버를 눌러 연결','자리를 눌러 보세요','눌러서 모두 켜기'];
+var HINT=['','플러그를 눌러 보세요','눌러서 덮개 여닫기','카드를 눌러 빼고 꽂기','서버를 눌러 연결','자리를 눌러 보세요','눌러서 모두 켜기'];
 addEventListener('pointermove',function(e){if(e.pointerType==='mouse'&&!calm.matches){mx=e.clientX/W-.5;my=e.clientY/H-.5}if(drag){var d=e.clientX-drag.x;if(Math.abs(d)>5){drag.moved=true}if(drag.moved&&cur<6){spin[cur]=drag.a-d/W*3}}});
 canvas.addEventListener('pointerdown',function(e){drag={x:e.clientX,y:e.clientY,a:spin[cur],moved:false}});
 addEventListener('pointercancel',function(){drag=null});
