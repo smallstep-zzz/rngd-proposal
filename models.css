@@ -1,0 +1,13 @@
+html.list{scroll-snap-type:none}.list main{pointer-events:auto;padding:104px var(--m) 32px;max-width:1280px}
+.list header{left:0;right:0;top:0;padding:16px var(--m);background:#0b0b0b}
+.list h1{font-size:clamp(28px,3.4vw,44px)}.list h2{font-size:22px;margin-top:40px}.list h3{font-size:17px;overflow-wrap:anywhere}
+.list section{display:block;height:auto;min-height:0;padding:0}.note{font-size:13px;color:#aaa;margin-top:8px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;padding-bottom:20px;border-bottom:4px solid var(--red)}
+.tabs button{margin:0;background:none;border:1px solid #666;font-weight:400;padding:8px 14px;min-height:44px}.tabs button[aria-pressed=true]{background:var(--red);border-color:var(--red)}
+.cards,.fams{list-style:none;display:grid;gap:12px;margin-top:16px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.cards li,.fams>li{background:#141414;border:1px solid #2c2c2c;padding:16px;display:flex;flex-direction:column;gap:8px}
+.cards li[hidden],.fams>li[hidden]{display:none}
+.cards p{font-size:14px;color:#ddd}.cards .cat{font-size:12px;color:#ff6a55}.cards .src{align-self:flex-start;font-size:12px;padding:3px 8px;background:var(--red);border:1px solid var(--red);color:#fff}.cards .src.fury{background:none;border-color:#777;color:#ddd}.cards a{margin-top:auto;min-height:44px;display:flex;align-items:flex-end}
+.fams ul{list-style:none;font-size:14px;display:grid;gap:6px}.fams ul li{display:flex;gap:8px;align-items:baseline}
+.list i{display:inline-block;width:8px;height:8px;border-radius:50%;flex:none;margin:0 6px 0 0}.list i.ok{background:var(--red)}.list i.exp{border:1px solid #999}.note i+i,.note i.exp{margin-left:12px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.list footer{margin-top:40px;font-size:13px;color:#999}
